@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="4A190BCF-4481-4dce-B931-F6EDAC1B595C" name="LSW2" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-E5-1A-7E" com_port="2001" bootmode="0" cx="619.000000" cy="267.000000" edit_left="646" edit_top="321">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="4BEB5F71-D0B6-4387-B576-97205C58C68D" name="STA2" poe="0" model="STA" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-82-7A-11  -simsta_check 0 " system_mac="54-89-98-82-7A-11" com_port="0" bootmode="0" cx="265.000000" cy="316.000000" edit_left="292" edit_top="370">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="DADC0F34-F2AD-4543-8BE3-970C38F0DE2C" name="STA1" poe="0" model="STA" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-04-40-84  -simsta_check 0 " system_mac="54-89-98-04-40-84" com_port="0" bootmode="0" cx="274.000000" cy="171.000000" edit_left="301" edit_top="225">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="50098898-812E-41f3-B538-492A5006C321" name="AP1" poe="0" model="AP2050" settings=" -apMac 00-E0-FC-5D-47-C0 -apSN 210235448310224FDE3E" system_mac="00-E0-FC-5D-47-C0" com_port="2002" bootmode="0" cx="384.000000" cy="264.000000" edit_left="411" edit_top="318">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="5" />
+            </slot>
+        </dev>
+        <dev id="CCB88EB1-2DD0-47f6-9415-B7E0C74D5D97" name="AC1" poe="0" model="AC6005" settings="" system_mac="00-E0-FC-E1-69-24" com_port="2000" bootmode="0" cx="905.000000" cy="260.000000" edit_left="932" edit_top="314">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="8" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="CCB88EB1-2DD0-47f6-9415-B7E0C74D5D97" destDeviceID="4A190BCF-4481-4dce-B931-F6EDAC1B595C">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="0" srcBoundRect_X="888.829163" srcBoundRect_Y="288.056641" srcOffset_X="0.000000" srcOffset_Y="0.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="689.170837" tarBoundRect_Y="292.943359" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="4A190BCF-4481-4dce-B931-F6EDAC1B595C" destDeviceID="50098898-812E-41f3-B538-492A5006C321">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="0" srcBoundRect_X="602.819763" srcBoundRect_Y="293.448761" srcOffset_X="0.000000" srcOffset_Y="0.000000" tarIndex="0" tarBoundRectIsMoved="0" tarBoundRect_X="454.180237" tarBoundRect_Y="291.551239" tarOffset_X="0.000000" tarOffset_Y="0.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips />
+</topo>
